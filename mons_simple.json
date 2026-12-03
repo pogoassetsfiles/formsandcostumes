@@ -3834,6 +3834,16 @@
     "shiny": true,
     "shadow": false
   },
+  "772": {
+    "released": true,
+    "shiny": false,
+    "shadow": false
+  },
+  "773": {
+    "released": true,
+    "shiny": false,
+    "shadow": false
+  },
   "774": {
     "released": true,
     "shiny": false,
@@ -4136,17 +4146,17 @@
   },
   "837": {
     "released": true,
-    "shiny": false,
+    "shiny": true,
     "shadow": false
   },
   "838": {
     "released": true,
-    "shiny": false,
+    "shiny": true,
     "shadow": false
   },
   "839": {
     "released": true,
-    "shiny": false,
+    "shiny": true,
     "shadow": false
   },
   "840": {
